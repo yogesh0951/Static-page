@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Static Website for S3 Hosting
 
 This is a complete static website ready to be uploaded to Amazon S3 for hosting.
@@ -180,3 +181,7 @@ For pricing: https://aws.amazon.com/s3/pricing/
 ---
 
 Happy learning! Your static website is ready to go! 🚀
+=======
+# Static-page
+Practical
+>>>>>>> 41c2ebdda31e4fb3e955649c6c57197110c216d9
