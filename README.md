@@ -3,7 +3,7 @@
 
 This is a complete static website ready to be uploaded to Amazon S3 for hosting.
 
-## Files Included
+## Files Included   
 
 - `index.html` - Main website page (homepage with all sections)
 - `404.html` - Custom 404 error page
