@@ -1,5 +1,5 @@
 <<<<<< HEAD
-# Static Website for S3 Hosting
+# Static Websites for S3 Hosting
 
 This is a complete static website ready to be uploaded to Amazon S3 for hosting.
 
